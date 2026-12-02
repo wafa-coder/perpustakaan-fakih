@@ -1,0 +1,8 @@
+{
+  "name": "Perpustakaan Digital Dr. H. Muhammad Fakih Khusni",
+  "description": "Katalog karya tulis, artikel, presentasi, dan kajian keislaman Dr. H. Muhammad Fakih Khusni, S.Ag., M.S.I., M.M. dengan antarmuka editorial yang tenang dan modern.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
